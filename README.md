@@ -1,70 +1,88 @@
-# Hi, I'm Eliot Baker 👋
+<h1 align="center">Eliot Baker</h1>
 
-Senior Front-End Developer crafting pixel-perfect interfaces. I specialize in building responsive user experiences with TypeScript, React, and Next.js. I bridge the gap between design concepts and technical implementation, fostering best practices with consistent code reviews and guiding architectural patterns.
+<p align="center">
+  <a href="https://www.eliotbaker.com">
+    <img alt="Senior Full-Stack Engineer · TypeScript · React · Python · Product UIs and the APIs behind them" src="https://readme-typing-svg.demolab.com?font=Raleway&weight=600&size=22&pause=1200&color=4A6FA5&center=true&vCenter=true&width=620&lines=Senior+Full-Stack+Engineer;TypeScript+%C2%B7+React+%C2%B7+Python;Product+UIs+and+the+APIs+behind+them"/>
+  </a>
+</p>
 
-[![Website](https://img.shields.io/badge/Website-eliotbaker.com-blue)](https://www.eliotbaker.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-eliotbaker-0077B5)](https://www.linkedin.com/in/eliotbaker)
-[![GitHub](https://img.shields.io/badge/GitHub-ebaker-181717)](https://github.com/ebaker)
+<p align="center">
+  <a href="https://www.eliotbaker.com"><img alt="Website" src="https://img.shields.io/badge/eliotbaker.com-4a6fa5?style=flat-square"/></a>
+  <a href="https://www.eliotbaker.com/Eliot-Baker-Resume.pdf"><img alt="Resume" src="https://img.shields.io/badge/Resume-PDF-4a6fa5?style=flat-square"/></a>
+  <a href="https://www.linkedin.com/in/eliotbaker"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-eliotbaker-0A66C2?style=flat-square"/></a>
+  <a href="mailto:contact@eliotbaker.com"><img alt="Email" src="https://img.shields.io/badge/contact@eliotbaker.com-555?style=flat-square"/></a>
+  <br/>
+  <img alt="Open to senior full-stack and frontend roles" src="https://img.shields.io/badge/Open_to-senior_full--stack_%26_frontend_roles-2ea44f?style=flat-square"/>
+  <img alt="San Francisco, CA" src="https://img.shields.io/badge/based_in-San_Francisco,_CA-555?style=flat-square"/>
+</p>
+
+Senior full-stack engineer with 10+ years building polished product UIs in **TypeScript** and **React**, backed by **Python** APIs. Recently built more than half of 1up's **MCP server**, now listed in **Anthropic's Claude Connectors Directory**.
+
+### Senior Software Engineer · [1up](https://www.1up.ai)
+
+*2025 – Dec 2026 · Automates RFP and security questionnaire responses.*
+
+- **Design system.** Rebuilt the web app's global navigation and 5 core pages on a new design system, building out its components, shaping the UX with design, and shipping each page behind a feature flag.
+- **MCP server.** Listed our MCP server in Anthropic's Claude Connectors Directory: built 34 of its 64 tools, annotated all 64, and wrote the submission.
+- **Performance.** Cut question-list load time from 3–4s to 500–600ms in production with indexing and eager loading, unlocking 4× larger pages.
+- **Chrome extension.** Rebuilt the entire extension UI on components shared via an NX monorepo; proposed the message-area UX that shipped.
+- **Full stack.** Shipped CSV export, questionnaire metrics dashboards, and answer-regeneration controls end to end, from Django APIs to React UI.
+
+### Tech
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,tailwind,vite,django,postgres,nodejs,graphql,docker&theme=dark"/>
+    <img alt="TypeScript, JavaScript, Python, React, Next.js, Tailwind, Vite, Django, PostgreSQL, Node.js, GraphQL, Docker" src="https://skillicons.dev/icons?i=ts,js,py,react,nextjs,tailwind,vite,django,postgres,nodejs,graphql,docker&theme=light"/>
+  </picture>
+</p>
+
+**Frontend:** React, Next.js, Vite, NX, React Query, Recoil, Redux, Storybook, Vitest, Jest, Playwright, Tailwind, MUI, CSS-in-JS<br/>
+**Backend:** Django, Django REST Framework, PostgreSQL, Celery, GraphQL, Node.js, Express, Model Context Protocol (MCP)<br/>
+**Practices:** Technical leadership, component architecture, tool and API design for LLM agents, A/B testing, internationalization
 
 <details>
-<summary><h2>🚀 Experience</h2></summary>
+<summary><b>Earlier experience</b> · Alma, Juno Network, Tawkify, Yara, Lightbend</summary>
 
-### Senior Front End Software Engineer, Software Consultant (2022 - Present)
-- Develop web applications using TypeScript, Next.js, React, Recoil, Tailwind CSS, and libraries as needed
-- Create features for DAO and DEX decentralized applications by integrating smart contract protocols
-- Establish and implement front-end architectural patterns for emerging technology stack
-- Optimize front-end performance for responsive data updates and reduced time to interaction
-- Drive code quality through consistent code reviews and technical discussions
-- Guide new contributors in development practices and decentralized paradigms
+#### Senior Front End Software Engineer · [Alma](https://www.tryalma.ai)
+*2025 · AI immigration law startup.*
 
-### Senior Front End Software Engineer, Technical Lead @ Tawkify (2020 - 2022)
-- Led team planning and development of a mobile-first signup and onboarding flow using React, CSS-in-JS, and MUI
-- Established front-end patterns, streamlining and enhancing user sign-up processes
-- Conducted A/B split testing to improve UI/UX and optimize user journey
-- Collaborated with product/design teams for a cohesive UI/UX realization, bridging any technical gaps
-- Ensured consistent utilization of established patterns and best practices through thorough code reviews
-- Mentored junior developers, emphasizing best practices and guiding them through resolving blockers
+- Built the customer dashboard from 0-to-1, providing visibility across the platform, using React, Next.js, and react-query.
+- Implemented a drag-and-drop document assembly interface, reducing attorney processing time by 75%.
+- Built an analytics dashboard with filterable Recharts visualizations, surfacing case progress and throughput to clients.
 
-### Senior Front End Software Engineer @ Yara (2018 - 2020)
-- Developed features leveraging Next.js, React, Google Maps, GraphQL, HTML5, CSS-in-JS, and Express.js
-- Delivered responsive UI components for payments in 2 products, supporting i18n in 7 languages across 5 countries
-- Implemented an editable field mapping tool, leveraging GIS datasets to populate and streamline farm field management
-- Led sprint planning and releases for a team of engineers with asynchronous standups
-- Reviewed domestic and international team code submissions while collaborating on best coding practices
+#### Career break
+*2024*
 
-### Front End Software Engineer @ Lightbend (2015 - 2018)
-- Developed UI components using AngularJS, JavaScript, TypeScript, HTML, and CSS
-- Delivered mock to feature signup flow and administrative dashboards
-- Diagnosed and optimized client-side resource issues for improved performance at scale
-- Structured and implemented client-side unit test framework in Jasmine with Promises
+- Time off for family, then completed AI User Group's AI Engineering Workshop.
 
-### Software Engineer @ Maestro Interactive (2013 - 2014)
-- Developed client-side interfaces using CoffeeScript, Backbone.js, Stylus, and various third-party APIs
-- Created admin dashboard tools for a live event CMS used by major music festival brands
-- Contributed to documentation, guided new engineers on best practices, and reviewed code via GitHub pull requests
+#### Senior Front End Software Engineer, Consultant · [Juno Network](https://junonetwork.io)
+*2022 – 2023 · Open-source application platform.*
 
-### Software Engineer @ ColorQuick (2011 - 2013)
-- Developed web interfaces in HTML, CSS, JavaScript, jQuery, Bootstrap, and PHP interfacing with MySQL
-- Implemented changes to back-end service, adapting PDF generation from web portal data as requirements evolved
+- Established front-end architecture and state patterns in TypeScript, Next.js, React, and Recoil across the platform's apps.
+- Built data-dense interfaces for organization management, permissions, and asset trading against live-updating data sources.
+- Optimized rendering and data-fetching performance for real-time updates, reducing time to interaction.
+
+#### Senior Front End Software Engineer, Technical Lead · Tawkify
+*2020 – 2022 · Professional matchmaking service.*
+
+- Led team in planning and development of a mobile-first signup and onboarding process using React, CSS-in-JS, MUI, and PHP.
+- Established front-end patterns and component conventions adopted across the acquisition codebase.
+- Mentored developers through code reviews and 1-on-1s, helping resolve technical blockers and foster best practices.
+
+#### Senior Front End Software Engineer · Yara
+*2018 – 2020 · Global agriculture company creating digital farming tools.*
+
+- Developed features leveraging Next.js, React, Google Maps, GraphQL, HTML5, CSS-in-JS, and Express.js.
+- Delivered responsive UI components for payments in 2 products, internationalized for 7 languages in 5 countries.
+- Implemented an editable field mapping tool, leveraging GIS datasets to populate and streamline farm field management.
+
+#### Front End Software Engineer · Lightbend
+*2015 – 2018 · Enterprise Scala/Akka company.*
+
+- Built UI components and the user authentication flow using JavaScript, TypeScript, AngularJS, HTML, and CSS.
+- Diagnosed and optimized client-side resource issues for improved performance at scale.
 
 </details>
 
-<details>
-<summary><h2>🌟 Skills</h2></summary>
-
-### Languages & Frameworks
-JavaScript, TypeScript, Python, HTML5, CSS3, React, Angular, Next.js, Node.js, Express, PHP, GraphQL
-
-### Libraries & Tools
-Recoil, Redux, Apollo, Tailwind, MUI, styled-components, Jest, Playwright, Docker, Git, SQL, Vim, Emacs
-
-### Concepts & Practices
-Frontend Architecture, Responsive Design, Code Reviews, Planning, Mentorship, Internationalization, A/B Testing, Performance Optimization, Web3/DApps
-</details>
-
-<details>
-<summary><h2>📚 Education</h2></summary>
-
-- BS in Computer Engineering, Pennsylvania State University
-- AI Engineering Workshop, AI User Group San Francisco (2024)
-</details>
+B.S. Computer Engineering, Pennsylvania State University · Full details in my [resume](https://www.eliotbaker.com/Eliot-Baker-Resume.pdf).
